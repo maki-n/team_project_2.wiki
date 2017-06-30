@@ -5,3 +5,5 @@ Self introduction
 My name is Maki.
 Nice to meet you.
 
+Hello! My name is iizuka. Let's enjoy this class.
+
